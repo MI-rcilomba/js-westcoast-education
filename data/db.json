@@ -1,0 +1,93 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "JavaScript för nybörjare",
+      "courseNumber": "JS101",
+      "days": 45,
+      "price": 5995,
+      "image": "/assets/images/javascript.jpg",
+      "startDate": "2026-04-10",
+      "classroom": true,
+      "distance": true,
+      "description": "Javascript kurs osv"
+    },
+    {
+      "id": "2",
+      "title": "React för nybörjare",
+      "courseNumber": "RE201",
+      "days": 23,
+      "price": 4995,
+      "image": "/assets/images/react.jpg",
+      "startDate": "2026-05-05",
+      "classroom": true,
+      "distance": false,
+      "description": "React kurs osv"
+    },
+    {
+      "id": "3",
+      "title": "Python för nybörjare",
+      "courseNumber": "PY201",
+      "days": 35,
+      "price": 4995,
+      "image": "/assets/images/python.jpg",
+      "startDate": "2026-05-05",
+      "classroom": true,
+      "distance": false,
+      "description": "Python variabler osv"
+    },
+    {
+      "id": "4",
+      "title": "PHP för nybörjare",
+      "courseNumber": "PH201",
+      "days": 28,
+      "price": 4995,
+      "image": "/assets/images/php.jpg",
+      "startDate": "2026-05-05",
+      "classroom": false,
+      "distance": true,
+      "description": "PHP variabler osv"
+    },
+    {
+      "id": "0972",
+      "title": "test kurs",
+      "courseNumber": "TE1234",
+      "days": 45,
+      "price": 456646,
+      "image": "google.com/guioh.jpg",
+      "startDate": "2026-04-23",
+      "classroom": false,
+      "distance": true,
+      "description": "test kurs"
+    }
+  ],
+  "customers": [
+    {
+      "id": "2aac",
+      "name": "Rmz",
+      "address": "rmz alle 31",
+      "email": "rmz@test.com",
+      "phone": "123456"
+    },
+    {
+      "id": "2d90",
+      "name": "Rmzz",
+      "address": "test 12234",
+      "email": "r@ta.com",
+      "phone": "69069"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "356e",
+      "courseId": 1,
+      "customerId": "2aac"
+    },
+    {
+      "id": "62ce",
+      "courseId": 1,
+      "customerId": "2d90"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

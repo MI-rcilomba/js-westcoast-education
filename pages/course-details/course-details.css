@@ -1,0 +1,52 @@
+.back-button {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    text-decoration: none;
+    color: #111;
+    font-weight: 500;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+.course-details-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.course-details-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.course-details-card__image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.course-details-card__content {
+    padding: 1.5rem;
+}
+
+.course-details-card__content h2 {
+    margin-top: 0;
+}
+
+.course-details-card__button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.85rem 1.2rem;
+    background-color: #111;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.course-details-card__button:hover {
+    background-color: #333;
+}
